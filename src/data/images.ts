@@ -9,6 +9,94 @@ export interface ImageItem {
 
 export const galleryImages: ImageItem[] = [
   {
+    id: '55',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6905.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Serin des Canaries — 300mm · 1/320 · f/6.3 · ISO 1800',
+    category: 'Birds'
+  },
+  {
+    id: '54',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6882.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Perruche à collier — 110mm · 1/1250 · f/4.8 · ISO 5000',
+    category: 'Birds'
+  },
+  {
+    id: '53',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6859.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Huppe fasciée — 300mm · 1/1250 · f/6.3 · ISO 3200',
+    category: 'Birds'
+  },
+  {
+    id: '52',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6766.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Rorqual Commun — 300mm · 1/4000 · f/8 · ISO 800',
+    category: 'Mammals'
+  },
+  {
+    id: '51',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6753.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Dauphin tacheté de l\'Atlantique — 300mm · 1/4000 · f/6.3 · ISO 1100',
+    category: 'Mammals'
+  },
+  {
+    id: '50',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6709.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Exocet — 300mm · 1/4000 · f/10 · ISO 800',
+    category: 'Fishes'
+  },
+  {
+    id: '49',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6656.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Héron Garde-Boeufs — 300mm · 1/1600 · f/9 · ISO 800',
+    category: 'Birds'
+  },
+  {
+    id: '48',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6594.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Râle d\'eau — 500mm · 1/3200 · f/5.6 · ISO 1000',
+    category: 'Birds'
+  },
+  {
+    id: '47',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6572.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Épervier d\'Europe — 500mm · 1/3200 · f/5.6 · ISO 1100',
+    category: 'Birds'
+  },
+  {
+    id: '46',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6567.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Rouge-Gorge — 500mm · 1/3200 · f/9 · ISO 800',
+    category: 'Birds'
+  },
+  {
+    id: '45',
+    url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6565.webp',
+    width: 1000,
+    height: 600,
+    alt: 'Tarier Pâtre — 500mm · 1/3200 · f/7.1 · ISO 800',
+    category: 'Birds'
+  },
+  {
     id: '44',
     url: 'https://pub-d10472e1ed20439a8d45da80f3e9a86b.r2.dev/DSC_6559.webp',
     width: 1000,
